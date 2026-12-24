@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Samreen Fayyaz - Full-Stack Web Developer, Mathematics Student and Tech Community Leader.">
+  <meta name="theme-color" content="#071426">
+  <title>Samreen Fayyaz | Personal Portfolio</title>
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar" aria-label="Main navigation">
+      <a href="#home" class="logo rainbow-text" aria-label="Samreen Fayyaz home">SF.</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#leadership">Leadership</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <p class="hero-tag">WELCOME TO MY DIGITAL WORLD ✨</p>
+      <h1>Hi, I'm <span class="rainbow-text">Samreen Fayyaz</span></h1>
+      <h2>Full-Stack Web Developer</h2>
+      <p class="hero-description">Mathematics Student | Tech Community Leader</p>
+      <p>Where Mathematics Meets Technology &amp; Skills.</p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn">Explore My Work</a>
+        <a href="#contact" class="btn">Contact Me</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2 class="rainbow-text">About Me</h2>
+      <p>
+        I am Samreen Fayyaz, a Mathematics student at Bahauddin Zakariya
+        University, Multan, with a strong interest in technology, software
+        development and artificial intelligence.
+      </p>
+      <p>
+        I enjoy building creative digital experiences, learning new
+        technologies and leading tech communities.
+      </p>
+    </section>
+
+    <section id="skills" class="section">
+      <h2 class="rainbow-text">My Skills</h2>
+      <div class="skills-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>GitHub</span>
+        <span>Firebase</span>
+        <span>AI Tools</span>
+        <span>Web Development</span>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2 class="rainbow-text">Featured Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Smart Inventory Analyst AI</h3>
+          <p>
+            An intelligent inventory analysis project using Python, Pandas
+            and data processing technologies.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <h3>ChessMate</h3>
+          <p>An interactive chessboard project.</p>
+          <a href="https://github.com/rebiyamalik/chessbaord"
+             target="_blank" rel="noopener noreferrer">View Project →</a>
+        </article>
+
+        <article class="project-card">
+          <h3>ZGDC CASPAM Chapter</h3>
+          <p>
+            A technology community platform built with HTML, CSS,
+            JavaScript and Firebase.
+          </p>
+          <a href="https://zgdccaspamchapter.vercel.app"
+             target="_blank" rel="noopener noreferrer">Visit Website →</a>
+          <a href="https://github.com/rebiyamalik/ZGDC-CASPAM-Chapter"
+             target="_blank" rel="noopener noreferrer">GitHub Repository →</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <h2 class="rainbow-text">Education</h2>
+      <h3>BS Mathematics</h3>
+      <p>
+        Department of Mathematics, CASPAM<br>
+        Bahauddin Zakariya University, Multan<br>
+        3rd Semester
+      </p>
+    </section>
+
+    <section id="leadership" class="section">
+      <h2 class="rainbow-text">Leadership &amp; Activities</h2>
+      <article>
+        <h3>President – ZGDC CASPAM Chapter</h3>
+        <p>Leading technology learning, collaboration and developer community activities.</p>
+      </article>
+      <article>
+        <h3>Code Meet 2025</h3>
+        <p>Student-led initiative focused on Agentic AI, developer tools and AI-assisted programming.</p>
+      </article>
+      <article>
+        <h3>AI Baithak</h3>
+        <p>Promoting practical AI learning and exploration.</p>
+      </article>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="rainbow-text">Let's Connect</h2>
+      <p>Interested in technology, collaboration and creative projects? Connect with me.</p>
+      <div class="social-links">
+        <a href="https://github.com/seraphiesam62-gif"
+           target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/samreen-fiaz-5583313b2/"
+           target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Samreen Fayyaz. All Rights Reserved.</p>
+    <p class="rainbow-text">Where Mathematics Meets Technology &amp; Skills.</p>
+  </footer>
+
+  <script>
+    // Rainbow glitter cursor trail
+    (() => {
+      const colors = ["#ff0080", "#ff8c00", "#ffe600", "#00e676", "#00cfff", "#9b59ff"];
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      let lastParticleTime = 0;
+
+      document.addEventListener("mousemove", (event) => {
+        if (reducedMotion.matches) return;
+
+        const now = Date.now();
+        if (now - lastParticleTime < 30) return;
+        lastParticleTime = now;
+
+        const particle = document.createElement("span");
+        particle.className = "glitter-particle";
+        particle.setAttribute("aria-hidden", "true");
+
+        const color = colors[Math.floor(Math.random() * colors.length)];
+        particle.style.left = `${event.clientX}px`;
+        particle.style.top = `${event.clientY}px`;
+        particle.style.setProperty("--glitter-color", color);
+        particle.style.setProperty("--move-x", `${Math.random() * 50 - 25}px`);
+        particle.style.setProperty("--move-y", `${Math.random() * 50 - 25}px`);
+
+        document.body.appendChild(particle);
+        particle.addEventListener("animationend", () => particle.remove(), { once: true });
+      });
+    })();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
